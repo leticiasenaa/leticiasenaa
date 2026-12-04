@@ -1,5 +1,9 @@
+<p align="center">
+  <img width="100%" alt="Letícia Sena Banner" src="https://github.com/user-attachments/assets/db2f7deb-d944-4282-82cd-eac049cd98f5" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Letícia Sena</h1>
-<h3 align="center">Computer Science Undergraduate @UEPB • Python & Java Developer</h3>
+<h3 align="center">Computer Science Undergraduate @ UEPB • Python & Java Developer</h3>
 
 ---
 
@@ -54,4 +58,10 @@
   <a href="mailto:leticiasenabackup@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
+</p>
+
+---
+
+<p align="center">
+  <img width="100%" alt="Ocean Footer" src="https://github.com/user-attachments/assets/bebbc0f4-9e56-4f8c-a9f8-7d29c8a58a59" />
 </p>
