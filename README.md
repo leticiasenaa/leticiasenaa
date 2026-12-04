@@ -10,7 +10,7 @@
 
 - 🎓 **Education:** First-year Computer Science student at **Universidade Estadual da Paraíba (UEPB)** (2026.2).
 - 💻 **Currently Coding:** Building a solid foundation in **Python** and **Java**, focusing on algorithms, programming logic, and software development.
-- 🚀 **Current Project:** Developing a restaurant menu and inventory control system in Python (`tkinter`) with a five-person team.
+- 🚀 **Current Project:** Developing a restaurant menu and inventory control system in Python and HDML with a five-person team.
 - 🎨 **Creative Side:** Experienced in **Social Media Strategy, Copywriting, and Visual Design**, bringing clean UI/UX aesthetics into software development.
 - 📍 **Location:** Paraíba, Brazil.
 
