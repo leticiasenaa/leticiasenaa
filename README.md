@@ -2,7 +2,6 @@
   <img width="100%" alt="Letícia Sena Banner" src="https://github.com/user-attachments/assets/db2f7deb-d944-4282-82cd-eac049cd98f5" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Letícia Sena</h1>
 <h3 align="center">Computer Science Undergraduate @ UEPB • Python & Java Developer</h3>
 
 ---
